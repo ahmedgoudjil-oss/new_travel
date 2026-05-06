@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+travel-back/.env
+travel-front/dist/
+travel-back/node_modules/
+travel-front/node_modules/
